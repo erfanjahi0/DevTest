@@ -1,4 +1,4 @@
-name: Windows RDP via Cloudflare
+name: Dev-Action
 
 on:
   workflow_dispatch:
@@ -27,5 +27,4 @@ jobs:
         TUNNEL_TOKEN: ${{ secrets.CLOUDFLARE_TUNNEL_TOKEN }}
       run: |
         echo "Starting Tunnel... Please wait."
-        :: সরাসরি রান করা হবে যাতে আমরা লাইভ লগ দেখতে পাই
         cloudflared.exe tunnel run --token %TUNNEL_TOKEN%
